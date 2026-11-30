@@ -70,3 +70,8 @@ Projeto em desenvolvimento.
 
 \*\*SENAI Belo Jardim – Técnico em Desenvolvimento de Sistemas\*\*
 
+## Gerenciamento do Projeto
+
+O acompanhamento das atividades do TechOS é realizado por meio de um quadro Kanban no GitHub Projects.
+
+[ Acessar quadro Kanban do TechOS](https://github.com/users/malus200/projects/3/views/1)
