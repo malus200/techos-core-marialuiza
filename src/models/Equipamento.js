@@ -3,7 +3,7 @@ class Equipamento {
 
     constructor(id, clienteId, modelo, numeroSerie) {
         if (!modelo || !numeroSerie) {
-            throw new Error('Modelo e número de série são obrigatórios.');
+            throw new Error('Modelo e numero de serie sao obrigatorios.');
         }
 
         this.id = id;

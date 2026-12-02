@@ -1,10 +1,9 @@
-
 class Usuario {
     #senhaHash;
 
     constructor(nome, email, senhaHash) {
         if (!email || !email.includes('@')) {
-            throw new Error('E-mail inválido.');
+            throw new Error('Email invalido.');
         }
 
         this.nome = nome;

@@ -3,7 +3,7 @@ class OrdemServico {
 
     constructor(id, clienteId, equipamentoId, descricaoDefeito) {
         if (!descricaoDefeito) {
-            throw new Error('A descrição do defeito é obrigatória.');
+            throw new Error('A descricao do defeito e obrigatoria.');
         }
 
         this.id = id;
@@ -22,7 +22,7 @@ class OrdemServico {
         const statusPermitidos = ['ABERTA', 'EM_ANDAMENTO', 'CONCLUIDA'];
 
         if (!statusPermitidos.includes(novoStatus)) {
-            throw new Error('Status inválido.');
+            throw new Error('Status invalido.');
         }
 
         this.#status = novoStatus;
