@@ -1,9 +1,19 @@
 class Equipamento {
+    #numeroSerie;
+
     constructor(id, clienteId, modelo, numeroSerie) {
+        if (!modelo || !numeroSerie) {
+            throw new Error('Modelo e numero de serie sao obrigatorios.');
+        }
+
         this.id = id;
         this.clienteId = clienteId;
         this.modelo = modelo;
-        this.numeroSerie = numeroSerie;
+        this.#numeroSerie = numeroSerie;
+    }
+
+    getNumeroSerie() {
+        return this.#numeroSerie;
     }
 }
 
