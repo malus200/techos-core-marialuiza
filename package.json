@@ -1,0 +1,32 @@
+{
+  "name": "techos-core-marialuiza",
+  "version": "1.0.0",
+  "description": "\\# Sistema TechOS – Gestão de Ordens de Serviço",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/malus200/techos-core-marialuiza.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/malus200/techos-core-marialuiza/issues"
+  },
+  "homepage": "https://github.com/malus200/techos-core-marialuiza#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.26.1"
+  }
+}
