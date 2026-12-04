@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordens de Serviço | TechOS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>TechOS</h1>
+
+        <nav aria-label="Menu principal">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="nova-os.html">Nova OS</a>
+            <a href="lista-os.html">Ordens de Serviço</a>
+            <a href="login.html">Sair</a>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="boas-vindas">
+            <h2>Ordens de Serviço</h2>
+            <p>Consulte e acompanhe todas as ordens cadastradas.</p>
+        </section>
+
+        <section class="filtros-os">
+            <h3>Filtrar ordens</h3>
+
+            <div class="filtros-campos">
+                <div class="campo">
+                    <label for="busca">Buscar cliente ou equipamento</label>
+                    <input
+                        type="search"
+                        id="busca"
+                        placeholder="Digite para pesquisar"
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="filtro-status">Status</label>
+                    <select id="filtro-status">
+                        <option value="">Todos os status</option>
+                        <option value="Aberta">Aberta</option>
+                        <option value="Em andamento">Em andamento</option>
+                        <option value="Concluída">Concluída</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <section class="tabela-os">
+            <h3>Lista de ordens</h3>
+
+            <div class="tabela-responsiva">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nº OS</th>
+                            <th>Cliente</th>
+                            <th>Equipamento</th>
+                            <th>Problema</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>#001</td>
+                            <td>Maria Silva</td>
+                            <td>Notebook Dell</td>
+                            <td>Não liga</td>
+                            <td><span class="badge-status badge-aberta">Aberta</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#002</td>
+                            <td>João Santos</td>
+                            <td>Computador HP</td>
+                            <td>Lentidão</td>
+                            <td><span class="badge-status badge-andamento">Em andamento</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#003</td>
+                            <td>Ana Costa</td>
+                            <td>Impressora Epson</td>
+                            <td>Falha na impressão</td>
+                            <td><span class="badge-status badge-concluida">Concluída</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <a href="nova-os.html" class="botao-principal">
+                + Nova Ordem de Serviço
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="rodape-pagina">
+        TechOS Core © 2026 - Sistema de Gestão de Ordens de Serviço
+    </footer>
+
+</body>
+</html>

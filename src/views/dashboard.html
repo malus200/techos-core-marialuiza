@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | TechOS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>TechOS</h1>
+
+        <nav aria-label="Menu principal">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="nova-os.html">Nova OS</a>
+            <a href="lista-os.html">Ordens de Serviço</a>
+            <a href="login.html">Sair</a>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="boas-vindas">
+            <h2>Dashboard</h2>
+            <p>Bem-vindo ao painel de controle do TechOS!</p>
+        </section>
+
+        <section class="indicadores">
+            <article class="card-indicador aberta">
+                <h3>Ordens Abertas</h3>
+                <p class="numero">12</p>
+                <span class="status">Aberta</span>
+            </article>
+
+            <article class="card-indicador andamento">
+                <h3>Em Andamento</h3>
+                <p class="numero">08</p>
+                <span class="status">Em andamento</span>
+            </article>
+
+            <article class="card-indicador concluida">
+                <h3>Concluídas</h3>
+                <p class="numero">25</p>
+                <span class="status">Concluída</span>
+            </article>
+        </section>
+
+        <section class="resumo">
+            <h2>Resumo do Sistema</h2>
+            <p>Acompanhe aqui a situação das ordens de serviço cadastradas.</p>
+
+            <a href="nova-os.html" class="botao-principal">
+                + Cadastrar nova OS
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="rodape-pagina">
+        TechOS Core © 2026 - Sistema de Gestão de Ordens de Serviço
+    </footer>
+
+</body>
+</html>
