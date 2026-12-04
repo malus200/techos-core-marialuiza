@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova OS | TechOS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>TechOS</h1>
+
+        <nav aria-label="Menu principal">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="nova-os.html">Nova OS</a>
+            <a href="lista-os.html">Ordens de Serviço</a>
+            <a href="login.html">Sair</a>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="boas-vindas">
+            <h2>Cadastrar Ordem de Serviço</h2>
+            <p>Preencha os dados abaixo para registrar uma nova ordem.</p>
+        </section>
+
+        <section class="formulario-os">
+            <form action="#" method="post">
+
+                <div class="campo">
+                    <label for="cliente">Nome do cliente</label>
+                    <input
+                        type="text"
+                        id="cliente"
+                        name="cliente"
+                        placeholder="Digite o nome do cliente"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="equipamento">Equipamento</label>
+                    <input
+                        type="text"
+                        id="equipamento"
+                        name="equipamento"
+                        placeholder="Ex.: Notebook Dell"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="problema">Descrição do problema</label>
+                    <textarea
+                        id="problema"
+                        name="problema"
+                        rows="5"
+                        placeholder="Descreva o problema apresentado"
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="campo">
+                    <label for="tecnico">Técnico responsável</label>
+                    <input
+                        type="text"
+                        id="tecnico"
+                        name="tecnico"
+                        placeholder="Digite o nome do técnico"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="prioridade">Prioridade</label>
+                    <select id="prioridade" name="prioridade" required>
+                        <option value="">Selecione a prioridade</option>
+                        <option value="baixa">Baixa</option>
+                        <option value="media">Média</option>
+                        <option value="alta">Alta</option>
+                    </select>
+                </div>
+
+                <div class="botoes-formulario">
+                    <button type="submit">Cadastrar OS</button>
+                    <a href="dashboard.html" class="botao-secundario">Cancelar</a>
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="rodape-pagina">
+        TechOS Core © 2026 - Sistema de Gestão de Ordens de Serviço
+    </footer>
+
+</body>
+</html>
